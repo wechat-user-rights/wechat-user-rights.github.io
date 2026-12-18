@@ -1,0 +1,17 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **这是公开提问。任何人都可以看到你的 GitHub 用户名、标题和正文。**
+
+        请隐去账号、姓名和工单号，不要上传截图或聊天记录。不要向任何人提供密码或验证码。
+
+        Your GitHub username and question are public. Keep personal details, files and verification codes private.
+  - type: textarea
+    id: question
+    attributes:
+      label: 问题 · Question
+      description: 简述你已尝试过的步骤和想了解的具体问题。找到有帮助的回复后，可以将它标为答案。
+      placeholder: 你在哪一步遇到了困难？已经试过哪些办法？
+    validations:
+      required: true

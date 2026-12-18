@@ -1,0 +1,17 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **这是公开留言。任何人都可以看到你的 GitHub 用户名、标题和正文。**
+
+        请用文字概括经过，不要贴出微信号、手机号、工单号、聊天原文、二维码或截图。请保管好原件。
+
+        Your GitHub username and post are public. Leave out identifying details and attachments.
+  - type: textarea
+    id: message
+    attributes:
+      label: 留言 · Message
+      description: 可以谈谈自己的经历，或分享一个有用的办法。请把亲历和猜测分开。
+      placeholder: 你遇到了什么情况？哪一步最费时间，后来有进展吗？
+    validations:
+      required: true
