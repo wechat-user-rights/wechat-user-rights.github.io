@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'self'">
+<meta name="description" content="用七道选择题整理一次微信或 WeChat 申诉的经过与时间成本。在自己的设备上保存，不上传记录。">
+<title>微信用户权益 · WeChat User Rights | 申诉手记</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}html{background:#f3f6fa;color:#162d4a;font:16px/1.7 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+body{margin:0 auto;max-width:1060px;padding:0 5% 36px}header,footer,.tools,.head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{font-size:15px;border-bottom:1px solid #ccd6e0;padding:22px 0}header b{font-size:19px;letter-spacing:.06em}header b:before{content:"";display:inline-block;width:12px;height:16px;border:2px solid #126966;border-left:5px solid #126966;margin-right:9px;vertical-align:-2px}
+h1{font-weight:730;font-size:clamp(31px,4.3vw,47px);line-height:1.26;margin:12px 0 15px;letter-spacing:-.025em}p{margin:0}h2{font-size:21px;margin:0}small,.dim,footer{font-size:14px;color:#486079}strong,.tag,header span{color:#086861}header span:before{content:"";display:inline-block;border-radius:50%;background:#118274;width:8px;height:8px;vertical-align:2px;margin-right:8px}.hero{padding:36px 0 30px;max-width:695px}.tag{font-weight:650;font-size:14px;letter-spacing:.09em}
+main{display:grid;grid-template-columns:1.9fr 1fr;gap:24px;align-items:start}section{min-width:0;background:white;border:1px solid #d8e0e8;border-radius:14px;padding:25px}
+progress{display:block;width:100%;height:6px;border:0;appearance:none;margin:14px 0 21px;color:#12726a}progress::-webkit-progress-bar{background:#e0e9ec;border-radius:5px}progress::-webkit-progress-value{background:#12726a;border-radius:5px}
+label{display:block;font-weight:630;font-size:16px;margin:17px 0 7px}label span{font-size:13px;letter-spacing:.05em;font-weight:680;color:#087868;margin-right:10px;font-variant-numeric:tabular-nums}
+select,button{font:inherit;cursor:pointer;min-height:47px;border-radius:7px}select{width:100%;min-width:0;padding:9px 10px;border:1px solid #b5c2d1;background:#fff;color:#233c57;text-overflow:ellipsis}select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #df9f32;outline-offset:3px}
+button{background:#0a665e;border:1px solid transparent;color:white;padding:9px 16px;font-weight:620}button:hover{background:#094e48}
+.ghost{background:transparent;color:#203c59;border-color:#b5c2d1}.ghost:hover{background:#eaf3f4}.tools{flex-wrap:wrap;margin:24px 0 8px;justify-content:start;gap:10px}
+aside{font-size:15px;padding:4px 4px 12px}aside h2{font-size:19px}aside p{margin:4px 0 20px;color:#354f69}aside hr{border:none;border-top:1px solid #cbd6e3;margin:24px 0}aside b{display:block;margin:18px 0 3px}
+#notice{min-height:24px;color:#076153;font-size:14px}#preview{background:#edf7f6;border-radius:7px;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:15px}
+footer{border-top:1px solid #ccd6e0;margin-top:28px;padding-top:16px;flex-wrap:wrap}
+@media(max-width:750px){main{display:block}section{padding:19px}aside{padding:25px 6px 0}.hero{padding:25px 0 23px}header{padding:17px 0}.tag,header span{font-size:13px}label span{margin-right:6px}header b{font-size:17px}button{font-size:15px}}
+@media print{html{background:white;font-size:12px}body{padding:0}header,.hero{padding:8px 0}h1{font-size:24px}main{display:block}section{border:0;padding:0}aside{padding-top:12px}aside p,aside b{margin:4px 0}button,.tools,#notice,progress,footer,#preview,aside hr{display:none!important}select{border:none;border-bottom:1px solid #aaa;border-radius:0;appearance:none;min-height:0;padding:2px}label{margin:6px 0 0;font-size:13px}}
+</style></head>
+<body>
+<header><b>申诉手记</b><span>本机填写 · 无需登录</span></header>
+<div class="hero"><p class="tag">微信用户权益 · WeChat User Rights</p>
+<h1>一次申诉，花了你多久？</h1>
+<p>用七道选择题记下自己的经历。把亲自花的时间和等待回复的时间分开算。顺利恢复、没有申诉或未遇到限制，也可以记录。</p></div>
+<main>
+<section aria-labelledby="title">
+<div class="head"><h2 id="title">记录一次经历</h2><small id="count" aria-live="polite">已选 0 / 7</small></div>
+<progress id="bar" max="7" value="0" aria-label="填写进度"></progress>
+<noscript>可勾选后使用浏览器打印。保存为文字需要启用 JavaScript。</noscript>
+<form autocomplete="off" id="entry">
+<label for="product"><span>01</span>使用的产品</label><select id="product" data-title="使用的产品"><option value="">请选择</option><option value="weixin">微信</option><option value="wechat">国际版 WeChat</option><option value="other">开发者工具或不确定</option></select>
+<label for="event"><span>02</span>发生了什么？</label><select id="event" data-title="发生了什么？"><option value="">请选择</option><option value="restriction">账号或功能受限</option><option value="warning">他人看到风险警示</option><option value="data">个人信息或数据导出问题</option><option value="capture">截图、录屏或辅助操作异常</option><option value="repo">开源仓库收到通知或被移除</option><option value="control">相似场景中未遇到限制</option></select>
+<label for="attempts"><span>03</span>提交过几次申诉或复核请求？</label><select id="attempts" data-title="提交过几次申诉或复核请求？"><option value="">请选择</option><option value="none">没有</option><option value="once">1 次</option><option value="2-4">2–4 次</option><option value="5plus">5 次以上</option><option value="unknown">记不清</option></select>
+<label for="effort"><span>04</span>你实际花了多少时间？不计等待回复</label><select id="effort" data-title="你实际花了多少时间？不计等待回复"><option value="">请选择</option><option value="zero">没有</option><option value="under30">不到 30 分钟</option><option value="30-120">30 分钟至不足 2 小时</option><option value="2-8">2 至不足 8 小时</option><option value="8plus">8 小时以上</option><option value="unknown">无法估计</option></select>
+<label for="wait"><span>05</span>多久收到针对个案的解释？</label><select id="wait" data-title="多久收到针对个案的解释？"><option value="">请选择</option><option value="day">24 小时以内</option><option value="week">超过 1 天至 7 天</option><option value="weeks">超过 7 天</option><option value="none">至今没有具体解释</option><option value="na">未申诉或不适用</option></select>
+<label for="outcome"><span>06</span>现在的结果</label><select id="outcome" data-title="现在的结果"><option value="">请选择</option><option value="restored">已恢复或解决</option><option value="part">部分解决</option><option value="pending">仍未解决</option><option value="na">无须处理或不确定</option></select>
+<label for="evidence"><span>07</span>手中最直接的材料是什么？只选类型</label><select id="evidence" data-title="手中最直接的材料是什么？只选类型"><option value="">请选择</option><option value="notice">处置通知或界面记录</option><option value="reply">往来邮件或申诉回执</option><option value="public">公开通知、公告或裁判</option><option value="device">设备记录</option><option value="memory">仅有本人回忆</option></select>
+<div class="tools">
+<button type="button" id="save">保存为文字</button>
+<button type="button" class="ghost" id="print">打印</button>
+<button type="reset" class="ghost">清空</button>
+</div>
+<p id="notice" role="status"></p>
+<pre id="preview" hidden></pre>
+<p class="dim">未选的题会标记为“未填写”。本页不上传答案，也不自动保存进度。关闭前请保存到自己的设备上。</p>
+</form></section>
+<aside><h2>如何留下有用的记录</h2>
+<b>把时间记清楚</b><p>同一次限制只记一份。另存每次发出申诉、收到回执和恢复功能的时间。收到自动回执后，仍要单独记下首次得到具体解释的时间。</p>
+<b>区分事实与猜测</b><p>例如，“在会议上添加联系人后收到限制提示”是经历。具体触发条件如果没有写在通知里，就标为未知。</p>
+<b>原件由自己保管</b><p>保留原始通知、回信和版本信息。需要分享时另做副本，遮住头像、账号、二维码、工单号和第三人的资料。不要公开原件。</p>
+<hr><h2>这份表会寄给谁？</h2><p><strong>不会自动发送给任何人。</strong> 这份表只用来整理材料。保存文本不会发起申诉或提交案例。分享前请先检查内容和发送账号是否会暴露身份。</p>
+<p class="dim">在线访问本站或下载空白表时，GitHub Pages 会记录访问者的 IP 地址。把空白网页保存为 HTML 后，可断网使用。</p><button class="ghost" type="button" id="blank" hidden>下载空白表，供离线填写</button><p id="saved" role="status" class="dim"></p></aside>
+</main>
+<footer><span>个人记录工具 · 与平台无隶属关系</span><span>不接收附件或捐款</span></footer>
+<script>
+const byId=id=>document.getElementById(id);
+if(location.protocol==='https:') byId('blank').hidden=false;
+const items=Array.from(document.querySelectorAll('select'));
+function statusUpdate(){
+ const n=items.filter(x=>x.value).length;
+ byId('bar').value=n;
+ byId('count').textContent='已选 '+n+' / '+items.length;
+ byId('notice').textContent='';
+ byId('preview').hidden=true;
+ byId('preview').textContent='';
+}
+byId('entry').addEventListener('change',statusUpdate);
+byId('entry').addEventListener('reset',()=>setTimeout(statusUpdate,0));
+byId('print').onclick=()=>window.print();
+byId('save').onclick=()=>{
+ const record=['微信与 WeChat · 个人经历记录','',...items.map((x,i)=>(i+1)+'. '+x.dataset.title+'\n'+(x.value?x.selectedOptions[0].textContent:'未填写')),'','仅供个人留存。此文件没有提交给任何机构。'].join('\n');
+ byId('preview').textContent=record;
+ byId('preview').hidden=false;
+ byId('notice').textContent='若下载未开始，可直接选中下方文字保存。';
+ download(new Blob(['\uFEFF'+record],{type:'text/plain;charset=utf-8'}),'申诉手记.txt');
+};
+function download(blob,name){
+ const link=document.createElement('a');
+ const url=URL.createObjectURL(blob);
+ link.href=url;link.download=name;document.body.appendChild(link);link.click();link.remove();
+ setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+byId('blank').onclick=async()=>{
+ const msg=byId('saved');
+ try{
+  const file=await fetch('index.html',{credentials:'omit',cache:'force-cache',redirect:'error'});
+  if(!file.ok)throw Error();
+  download(await file.blob(),'appeal-notes.html');
+  msg.textContent='若浏览器未下载，可用“保存网页”功能保留空白表。';
+ }catch{msg.textContent='未能下载。请在联网后重试。'}
+};
+window.addEventListener('pageshow',statusUpdate);
+</script></body></html>
